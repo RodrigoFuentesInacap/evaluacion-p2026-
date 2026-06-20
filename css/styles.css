@@ -23,3 +23,83 @@ img {
 body {
   font-size: 1.6rem;
 }
+
+.header {
+  background-color: #000000;
+  padding: 6.4rem 3.2rem;
+  display: flex;
+}
+
+.navbar{
+  background-color: #ffffff ;
+  height: 5.2rem;
+  border:  0.1rem solid #e0ddd5;
+  padding:  3.2rem; 
+  display: flex;
+  align-items: center;  
+  justify-content: space-between;
+}
+
+.autentico {
+  color: #c0392b ;
+  border: 0.1rem solid;
+  font: 1rem;
+  padding: 0.4rem 1.2rem;
+  border-radius: 2rem;
+  margin-bottom: 2rem;
+}
+
+
+.h1 {
+  color: #ffffff;
+  font-size: 3.6rem;
+  font-weight: bold;
+  line-height: 1.2rem;
+  margin-bottom: 1.4rem;
+}
+
+.h1 span {
+  color: #c0392b ;
+  font-size: 3.6rem;
+  font-weight: bold;
+  line-height: 1.2rem;
+  margin-bottom: 1.4rem;
+}
+
+.tradicion {
+  color: #888888;
+  font-size: 1.3rem;
+  line-height: 1.8;
+  max-width: 34rem;
+  margin-bottom: 2.8rem;
+}
+
+.botones {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem 1rem;
+
+}
+.boton-primario {
+  background-color: #c0392b;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 1rem 2.2rem;
+  border-radius: 0.6rem;
+  background: cover #a93226;
+}
+
+.boton-secundario {
+  background-color: transparent;
+  border: 0.1rem solid;
+  color: #cccccc;
+  font-size: 1.2rem;
+  padding: 1rem 1.8rem;
+  border-radius: 0.6rem;
+}
+
+.piedepagina {
+  background-color: #111111 ;
+  padding: 3.6rem 3.2rem 2rem;
+}
